@@ -1,16 +1,11 @@
 body {
   font-family: Arial, Helvetica, sans-serif;
-  background: #f5f7fa;
+  background: #f4f6fb;
 }
 
 .container {
-  max-width: 900px;
-  margin: auto;
-  padding: 30px;
-}
-
-h1 {
-  margin-bottom: 20px;
+  width: 900px;
+  margin: 40px auto;
 }
 
 .form-row {
@@ -22,13 +17,13 @@ h1 {
 input {
   padding: 8px;
   border: 1px solid #ccc;
-  border-radius: 4px;
+  border-radius: 6px;
 }
 
 button {
   padding: 8px 14px;
+  border-radius: 6px;
   border: none;
-  border-radius: 5px;
   background: #2563eb;
   color: white;
   cursor: pointer;
@@ -39,22 +34,60 @@ button:hover {
 }
 
 .table {
-  margin-top: 15px;
   width: 100%;
   border-collapse: collapse;
-  background: white;
+  margin-top: 20px;
 }
 
 .table th,
 .table td {
   border: 1px solid #ddd;
   padding: 10px;
+  text-align: left;
 }
 
 .table th {
-  background: #f1f5f9;
+  background: #2563eb;
+  color: white;
 }
 
 .actions button {
-  margin-right: 6px;
+  margin-right: 8px;
+}
+
+/* primary action */
+button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+/* add/update student button */
+.form-row button {
+  background: #2563eb;
+}
+
+/* delete button */
+.actions button:first-child {
+  background: #ef4444;
+  color: white;
+}
+
+/* edit button */
+.actions button:last-child {
+  background: #10b981;
+  color: white;
+}
+
+/* download button */
+.container > button {
+  background: #6366f1;
+  margin-top: 10px;
+}
+
+button:hover {
+  opacity: 0.9;
 }
